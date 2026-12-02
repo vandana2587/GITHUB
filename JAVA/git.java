@@ -11,8 +11,10 @@ public class git {
         int b=20;
         int sum=a+b;
         int prod=a*b;
+        int sub=b-a;
         System.out.println(sum);
         System.out.println(prod);
+        System.out.println(sub);
     }
 
     
